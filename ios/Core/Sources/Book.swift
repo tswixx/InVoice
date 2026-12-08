@@ -64,7 +64,7 @@ struct Book: Codable, Equatable {
         return self
     }
     func data() throws -> Data {
-        let e = JSONEncoder(); e.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
+        let e = JSONEncoder(); e.outputFormatting = [.prettyPrinted, .sortedKeys]
         let data = try e.encode(checked()); guard data.count <= 8*1024*1024 else { throw Fault.archive }; return data
     }
     static func decode(_ data: Data) throws -> Book {
