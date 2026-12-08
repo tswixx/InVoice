@@ -1,0 +1,16 @@
+**/.gradle/
+**/.kotlin/
+**/build/
+**/local.properties
+**/DerivedData/
+**/xcuserdata/
+**/.DS_Store
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+ios/Local.xcconfig
+ios/*.xcodeproj/
+artifacts/
+.idea/
+__pycache__/

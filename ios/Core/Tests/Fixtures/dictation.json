@@ -1,0 +1,56 @@
+[
+  {
+    "text": "Invoice Marcus Vance four hundred eighty dollars for replacing the main breaker panel, plus ninety-five dollars for parts, due in seven days.",
+    "client": "Marcus Vance",
+    "labels": [
+      "replacing the main breaker panel",
+      "parts"
+    ],
+    "qty": [
+      100,
+      100
+    ],
+    "unit": [
+      48000,
+      9500
+    ],
+    "days": 7,
+    "tax": 0,
+    "total": 57500
+  },
+  {
+    "text": "Bill Ada West 2.5 hours at 80 dollars each plus 10 dollars for supplies, 15 percent tax, net 30",
+    "client": "Ada West",
+    "labels": [
+      "hours",
+      "supplies"
+    ],
+    "qty": [
+      250,
+      100
+    ],
+    "unit": [
+      8000,
+      1000
+    ],
+    "days": 30,
+    "tax": 1500,
+    "total": 24150
+  },
+  {
+    "text": "Invoice Alex for panel inspection",
+    "client": "Alex",
+    "labels": [
+      "panel inspection"
+    ],
+    "qty": [
+      100
+    ],
+    "unit": [
+      0
+    ],
+    "days": 7,
+    "tax": 0,
+    "total": 0
+  }
+]

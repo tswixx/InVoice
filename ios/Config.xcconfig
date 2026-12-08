@@ -1,0 +1,5 @@
+INVOICE_BUNDLE = studio.invoice.mobile
+INVOICE_GROUP = group.$(INVOICE_BUNDLE)
+SUPABASE_HOST =
+SUPABASE_PUBLISHABLE_KEY =
+#include? "Local.xcconfig"
